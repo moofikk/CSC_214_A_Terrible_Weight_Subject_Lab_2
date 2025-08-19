@@ -16,7 +16,7 @@ public class Converter {
       lbString = " lbs";
     }
     return formattedValue + lbString;
-    }
+  }
 
   public String toPoundsAndOunces(int ounces) {
     int pounds = ounces / (int) ouncesInAPound;
